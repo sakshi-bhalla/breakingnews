@@ -21,7 +21,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 # huggingface-hub only: `check-adapter` resolves a Hub id and is advertised
 # as running without the gpu extra. Small, pure-Python, no torch.
-dependencies = ["huggingface-hub>=0.25"]
+dependencies = ["huggingface-hub>=0.34"]
 dynamic = ["version"]
 
 [project.urls]
@@ -39,9 +39,9 @@ breakingnews = "breakingnews.cli:main"
 [project.optional-dependencies]
 gpu = [
   "torch>=2.4",
-  "transformers>=4.45",
-  "peft>=0.13",
-  "safetensors>=0.4",
+  "transformers>=4.56",
+  "peft>=0.15",
+  "safetensors>=0.4.3",
   "accelerate>=0.34",
 ]
 
@@ -57,7 +57,7 @@ dev = [
 ]
 # The inference stack is an extra for users, but type checking and CI must be
 # able to resolve the lazy `import torch` inside loading.py and segmenter.py.
-typing = ["torch>=2.4", "transformers>=4.45", "peft>=0.13", "safetensors>=0.4"]
+typing = ["torch>=2.4", "transformers>=4.56", "peft>=0.15", "safetensors>=0.4.3"]
 test = ["pytest>=8", "pytest-cov>=6", "jsonschema>=4"]
 docs = ["sphinx>=8", "furo", "myst-parser", "sphinx-copybutton", "py-canon @ git+https://github.com/gojiplus/py-canon@v1"]
 

@@ -156,11 +156,11 @@ docs = ">=3.11.5"
 [package.metadata]
 requires-dist = [
     { name = "accelerate", marker = "extra == 'gpu'", specifier = ">=0.34" },
-    { name = "huggingface-hub", specifier = ">=0.25" },
-    { name = "peft", marker = "extra == 'gpu'", specifier = ">=0.13" },
-    { name = "safetensors", marker = "extra == 'gpu'", specifier = ">=0.4" },
+    { name = "huggingface-hub", specifier = ">=0.34" },
+    { name = "peft", marker = "extra == 'gpu'", specifier = ">=0.15" },
+    { name = "safetensors", marker = "extra == 'gpu'", specifier = ">=0.4.3" },
     { name = "torch", marker = "extra == 'gpu'", specifier = ">=2.4" },
-    { name = "transformers", marker = "extra == 'gpu'", specifier = ">=4.45" },
+    { name = "transformers", marker = "extra == 'gpu'", specifier = ">=4.56" },
 ]
 provides-extras = ["gpu"]
 
@@ -168,15 +168,15 @@ provides-extras = ["gpu"]
 dev = [
     { name = "codespell" },
     { name = "jsonschema", specifier = ">=4" },
-    { name = "peft", specifier = ">=0.13" },
+    { name = "peft", specifier = ">=0.15" },
     { name = "pydoclint", specifier = ">=0.5" },
     { name = "pyright", specifier = ">=1.1.390" },
     { name = "pytest", specifier = ">=8" },
     { name = "pytest-cov", specifier = ">=6" },
     { name = "ruff", specifier = ">=0.14" },
-    { name = "safetensors", specifier = ">=0.4" },
+    { name = "safetensors", specifier = ">=0.4.3" },
     { name = "torch", specifier = ">=2.4" },
-    { name = "transformers", specifier = ">=4.45" },
+    { name = "transformers", specifier = ">=4.56" },
 ]
 docs = [
     { name = "furo", marker = "python_full_version >= '3.11.5'" },
@@ -191,10 +191,10 @@ test = [
     { name = "pytest-cov", specifier = ">=6" },
 ]
 typing = [
-    { name = "peft", specifier = ">=0.13" },
-    { name = "safetensors", specifier = ">=0.4" },
+    { name = "peft", specifier = ">=0.15" },
+    { name = "safetensors", specifier = ">=0.4.3" },
     { name = "torch", specifier = ">=2.4" },
-    { name = "transformers", specifier = ">=4.45" },
+    { name = "transformers", specifier = ">=4.56" },
 ]
 
 [[package]]
