@@ -16,7 +16,11 @@ concurrency:
 
 jobs:
   ci:
-    uses: gojiplus/py-canon/.github/workflows/reusable-ci.yml@v1
+    # Pinned to py-canon 1.7.0. From Dec 6 the moving @v1 fails lint for any
+    # public repo not listed in gojiplus's FLEET file, and runs preen 0.13,
+    # which demands requires-python >=3.13 (this package supports 3.11+).
+    # Move forward deliberately, not via Dependabot auto-merge.
+    uses: gojiplus/py-canon/.github/workflows/reusable-ci.yml@cbbd23ce952c1d1590c3a1a6cc8d6307cf672db5 # v1.7.0
     with:
       wheel-import: breakingnews
       coverage-floor: 0
